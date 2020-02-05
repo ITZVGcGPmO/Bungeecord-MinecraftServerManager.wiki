@@ -7,7 +7,7 @@
 3. Create a server by executing `cs <servername>`
 ![](http://bignigg.ga/E8qLP.png)
 
-4. Join the server and watch as it starts automatically
+4. Join the server and watch as it starts automatically. join specific servers by getting a wildcard dns record and connecting via `<servername>.mydnsrecord.com`
 ![](http://bignigg.ga/UltIa.png)
 
 5. Set `ip_forward: true` in `config.yml` so you don't get this issue
