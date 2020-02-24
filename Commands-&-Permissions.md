@@ -19,6 +19,7 @@ msm.<servername>.* - "all of the above"
 
 ## Administrator Permission Node
 ```
+msm.reload - /msm reload
 msm.create - /create <servername> [distibution] [mcversion] [distversion] [restricted]
 msm.delete - /delete <servername>
 msm.* - "all commands for all servers"
