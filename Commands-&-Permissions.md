@@ -17,7 +17,7 @@ msm.<servername>.* - "all of the above"
 * "restricted" - require `bungeecord.server.<servername>`: ["true", "false"] - {bungee_restricted}-exists
 * {filename} - relevant file name
 
-## Administrator Permission Node
+## Administrator Permission Nodes
 ```
 msm.reload - /msm reload
 msm.create - /create <servername> [distibution] [mcversion] [distversion] [restricted]
