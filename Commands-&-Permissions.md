@@ -21,8 +21,9 @@ msm.<servername>.* - "all of the above"
 ## Administrator Permission Nodes
 ```
 msm.<servername>.reconnect.others - /relog <player>
+msm.<servername>.create - /create <servername> [distibution] [mcversion] [distversion] [restricted]
+msm.<servername>.delete - /delete <servername>
+msm.*.* - "all commands for all servers"
 msm.reload - /msm reload
-msm.create - /create <servername> [distibution] [mcversion] [distversion] [restricted]
-msm.delete - /delete <servername>
-msm.* - "all commands for all servers"
+msm.* - "all permissions"
 ```
