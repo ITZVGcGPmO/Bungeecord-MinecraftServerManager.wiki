@@ -1,7 +1,7 @@
 # Commands & Permissions
 ## Server-Specific Permission Nodes
 ```
-msm.<servername>.reconnect - /relog
+^msm.<servername>.denyreconnect - /relog
 msm.<servername>.exec - /exec [servername] <command>
 msm.<servername>.favicon - /favicon [servername] <favicon-url>
 msm.<servername>.motd - /motd [servername] <new-motd>
@@ -17,6 +17,7 @@ msm.<servername>.* - "all of the above"
 * "distversion" - a version of the distribution which is supported, or "latest" - {serverjar.txt}-line3
 * "restricted" - require `bungeecord.server.<servername>`: ["true", "false"] - {bungee_restricted}-exists
 * {filename} - relevant file name
+* ^ - inverse permission node
 
 ## Administrator Permission Nodes
 ```
