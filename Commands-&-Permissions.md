@@ -1,7 +1,7 @@
 # Commands & Permissions
 ## Server-Specific Permission Nodes
 ```
-msm.<servername>.reconnect.self - /relog
+msm.<servername>.reconnect - /relog
 msm.<servername>.exec - /exec [servername] <command>
 msm.<servername>.favicon - /favicon [servername] <favicon-url>
 msm.<servername>.motd - /motd [servername] <new-motd>
@@ -20,7 +20,7 @@ msm.<servername>.* - "all of the above"
 
 ## Administrator Permission Nodes
 ```
-msm.<servername>.reconnect.others - /relog <player>
+msm.<servername>.reconnectothers - /relog <player>
 msm.<servername>.create - /create <servername> [distibution] [mcversion] [distversion] [restricted]
 msm.<servername>.delete - /delete <servername>
 msm.*.* - "all commands for all servers"
